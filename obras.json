@@ -1,0 +1,86 @@
+{
+  "obras": [
+    {
+      "id": "sombras-del-vacio",
+      "titulo": "Sombras del Vacío",
+      "tipo": "original",
+      "estado": "en curso",
+      "portada": "imagenes/portadas/sombras-del-vacio.jpg",
+      "banner": "imagenes/portadas/sombras-del-vacio.jpg",
+      "sinopsis": "En un mundo donde las sombras tienen voluntad propia, Kael descubre que la suya lleva siglos esperando despertar. Una historia sobre identidad, oscuridad y lo que elegimos ser.",
+      "generos": ["Acción", "Sobrenatural", "Drama"],
+      "capitulos": [
+        {
+          "numero": 1,
+          "titulo": "El primer eco",
+          "fecha": "2025-01-10",
+          "paginas": [
+            "imagenes/obras/sombras-del-vacio/cap01/p001.jpg",
+            "imagenes/obras/sombras-del-vacio/cap01/p002.jpg",
+            "imagenes/obras/sombras-del-vacio/cap01/p003.jpg"
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "Fragmentos",
+          "fecha": "2025-02-01",
+          "paginas": [
+            "imagenes/obras/sombras-del-vacio/cap02/p001.jpg",
+            "imagenes/obras/sombras-del-vacio/cap02/p002.jpg"
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "El despertar",
+          "fecha": "2025-03-15",
+          "paginas": [
+            "imagenes/obras/sombras-del-vacio/cap03/p001.jpg",
+            "imagenes/obras/sombras-del-vacio/cap03/p002.jpg",
+            "imagenes/obras/sombras-del-vacio/cap03/p003.jpg",
+            "imagenes/obras/sombras-del-vacio/cap03/p004.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecos-de-papel",
+      "titulo": "Ecos de Papel",
+      "tipo": "fanmanga",
+      "estado": "completo",
+      "portada": "imagenes/portadas/ecos-de-papel.jpg",
+      "banner": "imagenes/portadas/ecos-de-papel.jpg",
+      "sinopsis": "Un fanmanga de exploración. Personajes conocidos en situaciones que nunca viste, dibujados con tinta y silencio.",
+      "generos": ["Fanwork", "Slice of life", "Melancólico"],
+      "capitulos": [
+        {
+          "numero": 1,
+          "titulo": "Lluvia en papel",
+          "fecha": "2024-11-20",
+          "paginas": [
+            "imagenes/obras/ecos-de-papel/cap01/p001.jpg",
+            "imagenes/obras/ecos-de-papel/cap01/p002.jpg"
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "La última página",
+          "fecha": "2024-12-05",
+          "paginas": [
+            "imagenes/obras/ecos-de-papel/cap02/p001.jpg",
+            "imagenes/obras/ecos-de-papel/cap02/p002.jpg",
+            "imagenes/obras/ecos-de-papel/cap02/p003.jpg"
+          ]
+        }
+      ]
+    }
+  ],
+  "autor": {
+    "nombre": "Tu nombre",
+    "bio": "Dibujante independiente. Creo mangas originales y fanworks desde las sombras. Cada página es una exploración.",
+    "redes": {
+      "twitter": "",
+      "instagram": "",
+      "pixiv": ""
+    }
+  }
+}
